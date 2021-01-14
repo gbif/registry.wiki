@@ -37,6 +37,7 @@ Here we are talking about the workflow/guidelines as well as the channels and to
 
 ### To do:
 * Implement permission scopes in the console.
+* Implement a system to create/fill in collections from EML files (dataset metadata).
 * Work on improving interface/email template/... to help non-editors make edit suggestions. NB: we might have to wait for item below before making a fully functional interface.
 From WP 2021:
 * > Establish a global editorial team formed by key stakeholders and authorities (including Index Herbariorum, iDigBio, ALA, NCBI Biocollections, DiSSCo, CETAF and GGBN) to agree on future data curation workflows, responsibilities, mandate and issue resolution mechanisms, and to guide development requirements
