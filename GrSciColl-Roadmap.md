@@ -47,3 +47,4 @@ From WP 2021:
 
 Here we are talking about what GrSciColl (= registry + Collection API) can be/is used for.
 * The Lookup service is used to link occurrence specimens on GBIF to institutions and collections.
+.... to finish
