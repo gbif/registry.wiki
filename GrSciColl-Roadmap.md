@@ -50,7 +50,7 @@ From WP 2021:
 
 Here we are talking about what GrSciColl (= registry + Collection API) can be/is used for.
 * The Lookup service is used to link occurrence specimens on GBIF to institutions and collections. It is documented [here](https://github.com/gbif/registry/blob/dev/registry-service/README.md)
-* IDigBio is also using the registry and collection API for their system: https://www.idigbio.org/portal/collections
+* IDigBio is also using the registry and collection API for their system: https://www.idigbio.org/portal/collections (how this was arranged: https://github.com/gbif/registry/issues/229)
 
 
 
