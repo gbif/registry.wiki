@@ -42,11 +42,16 @@ Here we are talking about the workflow/guidelines as well as the channels and to
 * Work on improving interface/email template/... to help non-editors make edit suggestions. NB: we might have to wait for item below before making a fully functional interface.
 
 From WP 2021:
+* > Document clear guidelines for data managers to avoid unnecessary record duplication, with a focus on decisions affecting citation and linking data.
 * > Establish a global editorial team formed by key stakeholders and authorities (including Index Herbariorum, iDigBio, ALA, NCBI Biocollections, DiSSCo, CETAF and GGBN) to agree on future data curation workflows, responsibilities, mandate and issue resolution mechanisms, and to guide development requirements
 * > Explore synchronization of content with the Consortium of European Taxonomic Facilities (CETAF) Registry (under development)
 
 ## Data Use
 
 Here we are talking about what GrSciColl (= registry + Collection API) can be/is used for.
-* The Lookup service is used to link occurrence specimens on GBIF to institutions and collections.
+* The Lookup service is used to link occurrence specimens on GBIF to institutions and collections. It is documented [here](https://github.com/gbif/registry/blob/dev/registry-service/README.md)
+* IDigBio is also using the registry and collection API for their system: https://www.idigbio.org/portal/collections
+
+
+
 .... to finish
