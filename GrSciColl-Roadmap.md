@@ -21,6 +21,7 @@ The situation at the moment is the following:
 * Document the types of identifiers supported.
 * Document Collection Catalogue (https://github.com/gbif/registry/issues/254) and fields.
 * Clean up as many duplicates and erroneous entries as possible.
+* Explore adding DOIs to entries.
 * More long-term: ask the community for input to rethink/improve the data model, see the WP 2021 item:
   > Pilot a profile of the TDWG Collection Descriptions to capture collection-level metadata; include taxa, geography, time and quantity dimensions as a minimum.
 
