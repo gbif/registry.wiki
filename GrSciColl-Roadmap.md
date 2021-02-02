@@ -5,6 +5,7 @@ First, here is a list of relevant documents and links to keep in mind:
 * [Part of the work program 2021 relating to the Catalogue collections](https://docs.gbif-uat.org/2021-work-programme/en/#activity-2c-catalogue-collections-2)
 * [GrSciColl-related open GitHub issues](https://github.com/gbif/registry/issues?q=is%3Aopen+is%3Aissue+label%3AGRSciColl)
 * [Collection API](https://www.gbif.org/developer/registry#collections)
+* https://discourse.gbif.org/t/integrated-summary-from-17-to-30-april-2020/2166
 
 ## Data Model and Content
 
